@@ -176,12 +176,12 @@ export const Footer: React.FC = () => {
             <Heart className="w-3.5 h-3.5 text-red-500 fill-red-500" />
             <span>by</span>
             <a
-              href="https://github.com/sofwanrsd"
+              href="https://github.com/mikir2x"
               target="_blank"
               rel="noopener noreferrer"
               className="text-slate-900 dark:text-white font-bold hover:text-brand-500 dark:hover:text-brand-400 transition-colors underline underline-offset-4 decoration-brand-500/40 hover:decoration-brand-500"
             >
-              Wanndev
+              mikir2x
             </a>
           </div>
         </div>

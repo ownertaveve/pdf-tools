@@ -2,7 +2,7 @@
 
 Platform web all-in-one utilitas PDF modern berbasis privasi (*privacy-first*). Seluruh pemrosesan dokumen dilakukan 100% di sisi klien (*client-side*) pada memori browser lokal perangkat Anda tanpa pernah mengunggah file ke server internet mana pun.
 
-Dikembangkan oleh **[Wanndev](https://github.com/sofwanrsd)**.
+Dikembangkan oleh **[mikir2x](https://github.com/mikir2x)**.
 
 ---
 
@@ -72,7 +72,7 @@ Dikembangkan oleh **[Wanndev](https://github.com/sofwanrsd)**.
 
 ```bash
 # Clone repository
-git clone https://github.com/sofwanrsd/pdf-tools.git
+git clone https://github.com/mikir2x/pdf-tools.git
 
 # Masuk ke direktori project
 cd pdf-tools
@@ -116,4 +116,4 @@ Kontribusi selalu disambut dengan senang hati!
 
 Proyek ini dilisensikan di bawah lisensi [MIT License](LICENSE) — bebas digunakan untuk kebutuhan pribadi maupun komersial.
 
-Dikembangkan dengan ❤️ oleh **[Wanndev](https://github.com/sofwanrsd)**.
+Dikembangkan dengan ❤️ oleh **[mikir2x](https://github.com/mikir2x)**.
