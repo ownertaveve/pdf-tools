@@ -2,7 +2,7 @@
   "name": "taveve-pdf",
   "version": "1.0.0",
   "description": "All-in-One Private Client-Side PDF Toolkit",
-  "author": "mikir2x (https://github.com/mikir2x)",
+  "author": "ownertaveve (https://github.com/ownertaveve)",
   "license": "MIT",
   "type": "module",
   "scripts": {
